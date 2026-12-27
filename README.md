@@ -38,4 +38,4 @@ Face recognition based staff attendance system with entry and exit tracking, wor
    py recognize.py
 
 ## Note
-Add your own logo and background image inside the static folder as college_logo.png and college_bg.jpg
+Add your own logo inside the static folder as college_logo.png
